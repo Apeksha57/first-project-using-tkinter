@@ -1,0 +1,21 @@
+from tkinter import *
+from tkinter import messagebox
+
+def click():
+   # messagebox.showinfo(title='this is an info messgae box',message='you are a person')
+   # messagebox.showwarning(title='this is a warning',message='you have a virus')
+   # messagebox.showerror(title='ERROR',message='retry later')
+
+
+    if messagebox.askokcancel(title='ask ok cancel',message='do you want to do this'):
+       print('you did this')
+    else:
+       print('you dint do this')
+ # there is also messagebox.askretrycancel and messagebox.askyesno
+
+window=Tk()
+
+button=Button(window,command=click,text='click me')
+button.pack()
+
+window.mainloop()

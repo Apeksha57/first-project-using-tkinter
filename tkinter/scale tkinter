@@ -1,0 +1,14 @@
+from tkinter import *
+
+def submit():# to put this symbol press alt + 0177 
+    print(f"the temperature is: ±{scale.get()} degrees c")
+
+window=Tk()
+
+scale=Scale(window,from_=100,to=0, length=600,orient=VERTICAL,fg='#69FAFF',bg='#111111')# 0 will be freezing point and 100 will be boiling point for water
+scale.pack()
+
+button=Button(window,text='submit',command=submit)
+button.pack()
+
+window.mainloop()

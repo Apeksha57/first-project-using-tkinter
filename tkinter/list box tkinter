@@ -1,0 +1,27 @@
+from tkinter import *
+# listbox=a listing of selecting text items within its own container
+
+def submit():# to put this symbol press alt + 0177 
+   food=[]
+   for index in listbox.curselection():
+      food.insert(index,listbox.get(index))  # cur stands for current selection
+window=Tk()
+
+
+
+listbox=Listbox(window,bg="#f7ffde",selectmode=MULTIPLE)
+listbox.pack()
+
+listbox.insert(1,"pizza")
+listbox.insert(2,"apple")
+listbox.insert(3,"mango")
+listbox.insert(4,"grapes")
+listbox.insert(5,"goa")
+listbox.insert(6,"kiss")
+listbox.insert(7,"nott")
+listbox.insert(8,"olive")
+
+button=Button(window,text='submit',command=submit)
+button.pack()
+
+window.mainloop()

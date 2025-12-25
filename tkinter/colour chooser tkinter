@@ -1,0 +1,23 @@
+from tkinter import*
+from tkinter import colorchooser # this s submodule
+
+
+def click():
+
+    color=colorchooser.askcolor()
+# we will get rgb values of that chosoen color
+    window.config(bg=color[1])
+
+window=Tk()
+
+
+window.geometry("420x420")# width and the height
+
+
+button=Button(text='click me',command=click)
+button.pack()
+
+
+window.mainloop()
+
+

@@ -1,0 +1,19 @@
+from tkinter import *
+# text widget=function liek a text area, you can enter multiple lines of text
+def submit():
+    input=text.get("1.0",END)
+    print(input)
+
+
+window=Tk()
+window.title('help me')
+
+text=Text(window,bg="#76b5c5",font=("Ink Free",25))
+text.pack()
+
+
+button=Button(window,command=submit,text='submit')
+button.pack()
+
+window.mainloop()
+

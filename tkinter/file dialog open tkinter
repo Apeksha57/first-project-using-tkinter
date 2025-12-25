@@ -1,0 +1,45 @@
+#from tkinter import *
+#from tkinter import filedialog
+
+
+
+
+#def openfile():
+ #  filepath= filedialog.askopenfilename()
+  # print(filepath)
+  # if filepath:
+   #   file=open(filepath,'r')# r means read text ,can also be rt
+    #  print(file.read())
+     # file.close()
+
+   
+
+#window=Tk()
+
+#button=Button(text="open",command=openfile)
+#button.pack()
+
+#window.mainloop() 
+# after running this code you will get OPEN BUTTON AND THEN directly takes u to choose the file and when u click open it will give the file path as your output
+
+from tkinter import filedialog, Tk, Button
+import docx   # ← ADD THIS
+
+def openfile():
+    filepath = filedialog.askopenfilename()
+    if filepath:
+        # REPLACE these lines:
+        # file = open(filepath, 'r')
+        # print(file.read())
+        # file.close()
+        
+        # WITH THIS:
+        doc = docx.Document(filepath)
+        print('\n'.join([p.text for p in doc.paragraphs]))
+
+window = Tk()
+
+button = Button(text="open", command=openfile)
+button.pack()
+
+window.mainloop()

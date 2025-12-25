@@ -1,0 +1,18 @@
+from tkinter import*
+from time import* # we will be creating 3 labels( time,day,date)
+
+def update():
+    time_string = strftime("%I:%M:%S %p") # for am or pm use lower case %p
+    time_label.config(text=time_string)
+
+    time_label.after(1000,update)
+
+
+window=Tk()
+time_label = Label(window,font=("Arial",100))
+time_label.pack()
+
+update()
+
+window.mainloop()
+

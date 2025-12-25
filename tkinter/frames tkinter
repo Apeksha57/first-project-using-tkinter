@@ -1,0 +1,20 @@
+from tkinter import *
+
+
+
+
+window=Tk()
+
+
+frame=Frame(window,relief=RAISED)# this gives kinda 3d effect
+frame.pack()
+
+
+button=Button(frame,text="w",font=("consolas",25),width=3).pack(side=TOP)# if u want w on top
+#button.pack()can be in one line
+button=Button(frame,text="s",font=("consolas",25),width=3).pack(side=LEFT)
+button=Button(frame,text="r",font=("consolas",25),width=3).pack(side=LEFT)
+button=Button(frame,text="t",font=("consolas",25),width=3).pack(side=LEFT)
+
+
+window.mainloop()

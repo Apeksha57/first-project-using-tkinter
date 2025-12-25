@@ -1,0 +1,20 @@
+from tkinter import *
+
+
+window=Tk()
+
+
+
+firstNameLabel= Label(window,text="first name: ").grid(row=0,column=0)# if we want it to be in top left corner
+firstNameLabel=Entry(window).grid(row=0,column=1)# this will be next to first name coz column 1 not 0
+
+lastNameLabel= Label(window,text="last name: ").grid(row=1,column=0)# if we want it to be in top left corner
+lastNameLabel=Entry(window).grid(row=1,column=1)
+
+emailLabel= Label(window,text="email: ").grid(row=2,column=0)# if we want it to be in top left corner
+emailLabel=Entry(window).grid(row=2,column=1)
+
+submitButton=Button(window,text="submit").grid()
+
+
+window.mainloop()

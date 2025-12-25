@@ -1,0 +1,23 @@
+from tkinter import *
+from tkinter.ttk import *
+import time
+
+def start():
+    tasks=10
+    x=0
+    while(x<tasks):
+        time.sleep(1)
+        bar['value']+=10
+        x+=1
+        Window.update_idletasks()
+
+    bar['value']+=10 # every time you click the download button it fills by 10 percent
+
+
+Window = Tk()
+bar=Progressbar(Window,orient=HORIZONTAL)
+bar.pack(pady=10)
+
+button=Button(Window,text="download",command=start).pack()
+
+Window.mainloop()

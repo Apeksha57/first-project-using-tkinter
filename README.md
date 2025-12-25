@@ -1,0 +1,1 @@
+This repository contains a collection of mini assignments and examples demonstrating various features and widgets of Tkinter, Python's standard GUI library. Each assignment focuses on a specific aspect of Tkinter programming, from basic widgets to more advanced concepts.
